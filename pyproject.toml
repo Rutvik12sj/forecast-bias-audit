@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forecast-bias-audit"
+version = "0.1.0"
+description = "Audit forecast accuracy with WAPE, MAPE, bias and tracking signal, keeping every denominator visible."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Rutvik Ramani" }]
+keywords = ["forecasting", "supply chain", "wape", "mape", "bias", "inventory"]
+dependencies = []
+
+[project.scripts]
+forecast-bias-audit = "forecast_bias_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
